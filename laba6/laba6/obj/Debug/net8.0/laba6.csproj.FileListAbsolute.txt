@@ -1,0 +1,14 @@
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\bin\Debug\net8.0\ErrorHandlingCalculator.exe
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\bin\Debug\net8.0\ErrorHandlingCalculator.deps.json
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\bin\Debug\net8.0\ErrorHandlingCalculator.runtimeconfig.json
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\bin\Debug\net8.0\ErrorHandlingCalculator.dll
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\bin\Debug\net8.0\ErrorHandlingCalculator.pdb
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.AssemblyInfoInputs.cache
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.AssemblyInfo.cs
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.csproj.CoreCompileInputs.cache
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.dll
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\refint\ErrorHandlingCalculator.dll
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.pdb
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ErrorHandlingCalculator.genruntimeconfig.cache
+C:\Users\пельмень\Desktop\C#\ErrorHandlingCalculator\ErrorHandlingCalculator\obj\Debug\net8.0\ref\ErrorHandlingCalculator.dll
